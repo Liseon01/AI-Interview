@@ -1,0 +1,12 @@
+{
+  "composure": 0.8080000000000014,
+  "confidence": 1.1182206182539687,
+  "engagement": 0.9090000000000014,
+  "enthusiasm": 0.7700000000000006,
+  "lastUpdated": "2025-11-13T06:21:25.873Z",
+  "model": "random_forest",
+  "negativity": 0.6907978333333332,
+  "nervousness": 0.8160000000000014,
+  "totalFeedbacks": 6,
+  "mlModel": "random_forest"
+}
